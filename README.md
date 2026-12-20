@@ -1,6 +1,6 @@
 # k-dsp-eq
 
-K1568 · 参数均衡器 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1568 · 参数均衡器 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 纯 K 参数均衡器(Parametric EQ)频段校验与增益映射器，强制中心频率严格低于奈奎斯特频率(sr/2)与合法 Q/dB 范围。
 
@@ -11,7 +11,7 @@ K1568 · 参数均衡器 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import dsp_eq;`：
 
 ```sh
-k add kense-labs/k-dsp-eq --version "^0.1.0"
+k add kense-labs/k-dsp-eq --version "^0.1.1"
 k lock
 k audit
 ```
