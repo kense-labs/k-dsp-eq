@@ -1,7 +1,7 @@
 namespace dsp_eq;
 
 import std;
-import .internal.core;
+import .internal.dsp_eq_core;
 
 struct EqBand {
     sample_rate: i64 = 48000,
@@ -39,6 +39,6 @@ fn adjust_band(req: EqBand&) -> EqBandResult {
         ok:           true,
         rc:           0,
         bandwidth_hz: (req.center_hz * 1000) / req.q_milli,
-        gain_milli:   core::gain_factor_milli(req.gain_db),
+        gain_milli:   dsp_eq_core::gain_factor_milli(req.gain_db),
     };
 }

@@ -1,4 +1,4 @@
-namespace core;
+namespace dsp_eq_core;
 
 import std;
 
