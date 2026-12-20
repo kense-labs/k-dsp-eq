@@ -1,0 +1,8 @@
+{
+  "scope": "纯 K 参数均衡器(Parametric EQ)频段校验与增益映射器，强制中心频率严格低于奈奎斯特频率(sr/2)与合法 Q/dB 范围。",
+  "domain": "采样率、中心频率(跨奈奎斯特边界)、增益 dB 与 Q 值共 24 组均衡器验证。",
+  "mutant": [
+    "    if req.center_hz <= 0 || req.center_hz * 2 >= req.sample_rate {",
+    "    if req.center_hz <= 0 || req.center_hz >= req.sample_rate {"
+  ]
+}
