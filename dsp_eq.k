@@ -17,7 +17,7 @@ struct EqBandResult {
     gain_milli:   i64  = 0,
 }
 
-fn eq_diagnostic(rc: i64) -> const u8[:] {
+inline fn eq_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "invalid_sample_rate"; }
     if rc == 2 { return "center_freq_violates_nyquist"; }
@@ -25,7 +25,7 @@ fn eq_diagnostic(rc: i64) -> const u8[:] {
     return "unknown_error";
 }
 
-fn adjust_band(req: EqBand&) -> EqBandResult {
+inline fn adjust_band(req: EqBand&) -> EqBandResult {
     if req.sample_rate < 8000 || req.sample_rate > 192000 {
         return EqBandResult { ok: false, rc: 1, .. };
     }
